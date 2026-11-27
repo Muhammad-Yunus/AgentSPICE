@@ -7,13 +7,13 @@
 *Hierarchical schematic capture, LTspice / PSpice / ngspice compatible netlist engine, Qucs-style 2-port S-parameter & Smith chart analysis, and real-time Modified Nodal Analysis (MNA) — running 100% client-side.*
 
 <p>
-  <img src="https://img.shields.io/badge/React-19.0-149ECA?style=for-the-badge&logo=react&logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/React-19.0-149ECA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iLTExLjUgLTEwLjIzMiAyMyAyMC40NjMiPjxjaXJjbGUgcj0iMi4wNSIgZmlsbD0iI2ZmZiIvPjxnIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIj48ZWxsaXBzZSByeD0iMTEiIHJ5PSI0LjIiLz48ZWxsaXBzZSByeD0iMTEiIHJ5PSI0LjIiIHRyYW5zZm9ybT0icm90YXRlKDYwKSIvPjxlbGxpcHNlIHJ4PSIxMSIgcnk9IjQuMiIgdHJhbnNmb3JtPSJyb3RhdGUoMTIwKSIvPjwvZz48L3N2Zz4%3D" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-7.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Vite-8.3-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
-  <img src="https://img.shields.io/badge/Solver-MNA_%2B_Newton--Raphson-0F172A?style=for-the-badge" alt="MNA + Newton-Raphson Solver" />
-  <img src="https://img.shields.io/badge/RF_Analysis-S--Params_%26_Smith_Chart-2563EB?style=for-the-badge" alt="Qucs S-Parameters & Smith Chart" />
-  <img src="https://img.shields.io/badge/Runtime-100%25_Browser--Native-16A34A?style=for-the-badge" alt="100% Browser Native" />
+  <img src="https://img.shields.io/badge/Solver-MNA_%2B_Newton--Raphson-0F172A?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDEyaDNsMi41LTYgNCAxMiAzLTggMiAyaDUuNSIvPjwvc3ZnPg%3D%3D" alt="MNA + Newton-Raphson Solver" />
+  <img src="https://img.shields.io/badge/RF_Analysis-S--Params_%26_Smith_Chart-2563EB?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BPGNpcmNsZSBjeD0iMTUiIGN5PSIxMiIgcj0iNS41Ii8%2BPHBhdGggZD0iTTMgMTJoMTgiLz48L3N2Zz4%3D" alt="Qucs S-Parameters & Smith Chart" />
+  <img src="https://img.shields.io/badge/Runtime-100%25_Browser--Native-16A34A?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BPHBhdGggZD0iTTMgMTJoMThNMTIgM2ExMyAxMyAwIDAgMSAwIDE4TTEyIDNhMTMgMTMgMCAwIDAgMCAxOCIvPjwvc3ZnPg%3D%3D" alt="100% Browser Native" />
 </p>
 
 </div>
