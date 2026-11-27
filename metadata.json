@@ -1,0 +1,6 @@
+{
+  "name": "AgentSPICE",
+  "description": "Browser-based Analog, RF, and Audio SPICE circuit schematic capture and Qucs-style simulation workstation with LTspice, PSpice, and ngspice netlist compatibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
