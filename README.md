@@ -25,7 +25,7 @@
 ### Schematic Capture & Live DC Bias Overlay
 
 <p align="center">
-  <img src="./docs/schematic-workspace.png" alt="AgentSPICE Hierarchical Schematic Editor with Live DC Voltage and Branch Current Bias Overlay" width="100%" />
+  <img src="./docs/schematic-workspace.png" alt="AgentSPICE HF Push-Pull RF Power Amplifier Schematic with Live DC Voltage and Branch Current Bias Overlay" width="100%" />
 </p>
 
 ### Workspaces & Analysis Views
@@ -37,14 +37,14 @@
       <p align="center"><strong>Multi-Pane Plots, Bode &amp; XY Builder</strong><br/><sub>Transient waveforms, Bode gain/phase, operating point table, dual Y-axis traces, markers &amp; RMS/peak statistics.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="./docs/models-curve-tracer.png" alt="SPICE Model Editor and MNA Semiconductor Curve Tracer" width="100%" />
-      <p align="center"><strong>SPICE Models &amp; MNA Curve Tracer</strong><br/><sub>Built-in <code>.model</code> / <code>.subckt</code> library editor with live MNA I-V curve tracing for diodes, BJTs, MOSFETs, and op-amps.</sub></p>
+      <img src="./docs/solver-console.png" alt="ngspice and AgentSPICE MNA Newton-Raphson Solver Console" width="100%" />
+      <p align="center"><strong>Solver Diagnostic Console</strong><br/><sub>Direct LU matrix dimension logging, node/branch initial transient solution, and multi-dialect SPICE parser diagnostics.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./docs/solver-console.png" alt="ngspice and AgentSPICE MNA Newton-Raphson Solver Console" width="100%" />
-      <p align="center"><strong>Solver Diagnostic Console</strong><br/><sub>Direct LU matrix dimension logging, node/branch initial transient solution, and multi-dialect SPICE parser diagnostics.</sub></p>
+      <img src="./docs/models-curve-tracer.png" alt="SPICE Model Editor and MNA Semiconductor Curve Tracer" width="100%" />
+      <p align="center"><strong>SPICE Models &amp; MNA Curve Tracer</strong><br/><sub>Built-in <code>.model</code> / <code>.subckt</code> library editor with live MNA I-V curve tracing for diodes, BJTs, MOSFETs, and op-amps.</sub></p>
     </td>
     <td width="50%" valign="top">
       <img src="./docs/quickstart-examples.png" alt="Reference Analog, RF and Audio Quick-Start Circuits" width="100%" />
